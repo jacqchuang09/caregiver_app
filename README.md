@@ -13,4 +13,4 @@ Open `index.html` in a browser. It is a single self-contained file (avatars and 
 
 Press **Photo demo** to watch Sarah add a photo to the plant routine and see it appear on Lulu's screen.
 
-Mary, Sarah, the care team and all data are fictional. Insights describe how Mary uses Lulu, not a clinical assessment. Avatar illustrations come from the "TPH Batch 2" set supplied by the team.
+Mary, Sarah, the care team and all data are fictional. Insights describe how Mary uses Lulu, not a clinical assessment. Avatar portraits were supplied by the team (Dr. Reyes and Grace Park drawn to match).
